@@ -2,7 +2,8 @@ import React, { useState, useEffect, useCallback } from 'react';
 import axios from 'axios';
 import './App.css';
 
-const API_BASE_URL = 'companies-api-backend-production.up.railway.app';
+const API_BASE_URL = 'https://companies-api-backend-production.up.railway.app/api';
+
 
 interface Filters {
   search: string;
